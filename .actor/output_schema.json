@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Domain SaaS & AI Stack Intelligence Dataset",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Per-Domain SaaS Stack, MX Gateways & Evidence",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

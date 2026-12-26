@@ -1,0 +1,18 @@
+{
+  "name": "apify-domain-saas-stack-intel",
+  "version": "1.0.0",
+  "description": "Zero-proxy, WAF-immune Apify Actor that uncovers hidden internal B2B SaaS and AI tools from public DNS TXT/SPF/MX/DMARC records plus passive HTML/header signals with exact field-level evidence.",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

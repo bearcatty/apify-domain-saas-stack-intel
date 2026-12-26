@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "domain-saas-stack-intel",
+  "title": "Domain SaaS & AI Stack Intel (DNS + HTML)",
+  "description": "Zero-proxy, WAF-immune B2B GTM tech stack enrichment for 1 to 500 domains. Decodes hidden internal SaaS & AI vendors (OpenAI, Anthropic, Cursor, Okta, Salesforce, HubSpot, Notion, 1Password, Proofpoint, etc.) from live Cloudflare/Google DoH TXT, recursive SPF, MX, and DMARC records, enriched with graceful passive HTML/header scanning and exact raw evidence provenance.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256
+}
